@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mint Starter Kit",
+  "name": "Trustt Docs (Exploring)",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -84,8 +84,8 @@
     }
   },
   "logo": {
-    "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "light": "/images/trustt-icon.svg",
+    "dark": "/images/trustt-icon.svg"
   },
   "navbar": {
     "links": [
